@@ -15,6 +15,9 @@ export function ImageWithFallback({
   fallbackTitle = 'DD-Company',
 }: ImageWithFallbackProps) {
   const [failed, setFailed] = useState(false);
+  const base = import.meta.env.BASE_URL;
+
+  const resolvedSrc = src.startsWith('/') ? `${base}${src.slice(1)}` : src;
 
   if (failed) {
     return (
@@ -33,7 +36,7 @@ export function ImageWithFallback({
 
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
