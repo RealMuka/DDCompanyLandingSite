@@ -86,7 +86,6 @@ app.post('/api/lead', async (req, res) => {
     `<b>Область:</b> ${escapeHtml(cleanRegion)}`,
     `<b>Населённый пункт:</b> ${escapeHtml(cleanLocality || 'Не указан')}`,
     `<b>Запрос:</b> ${escapeHtml(cleanRequestTitle || 'Не указан')}`,
-    `<b>Форма:</b> ${escapeHtml(cleanFormType || 'Не указана')}`,
     '',
     `<i>Получено: ${new Intl.DateTimeFormat('ru-RU', { dateStyle: 'short', timeStyle: 'short', timeZone: 'Europe/Minsk' }).format(new Date())}</i>`,
   ].join('\n');

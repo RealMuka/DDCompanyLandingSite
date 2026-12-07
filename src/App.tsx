@@ -831,6 +831,12 @@ export default function App() {
                     ddcompanyminsk@gmail.com
                   </a>
                 </div>
+                <div className="mt-7 border-t border-white/12 pt-6 text-sm leading-relaxed text-slate-300">
+                    <p className="font-semibold text-white">ООО "Тепло и Комфорт"</p>
+                    <p className="mt-1">УНП 193875046</p>
+                    <p className="mt-1">220068, г. Минск, ул. Некрасова, д. 114, офис 5-40</p>
+                    <p className="mt-1">Пн–пт 09:00–18:00</p>
+                  </div>
               </div>
 
               <div className="lg:col-span-6">
@@ -845,12 +851,6 @@ export default function App() {
                   </div>
                   <div className="mt-6">
                     <LeadForm onOpenPrivacy={() => setPrivacyOpen(true)} variant="section" />
-                  </div>
-                  <div className="mt-7 border-t border-white/12 pt-6 text-sm leading-relaxed text-slate-300">
-                    <p className="font-semibold text-white">ООО "Тепло и Комфорт"</p>
-                    <p className="mt-1">УНП 193875046</p>
-                    <p className="mt-1">220068, г. Минск, ул. Некрасова, д. 114, офис 5-40</p>
-                    <p className="mt-1">Пн–пт 09:00–18:00</p>
                   </div>
                 </div>
               </div>
